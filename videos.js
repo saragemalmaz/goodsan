@@ -4,7 +4,7 @@
    YouTube kanalı açılınca YOUTUBE_CHANNEL_URL değerini kanal adresiyle doldurun.
    Dizi boşken Videolar bağlantısı menüde görünmez; ilk video eklenince kendiliğinden görünür. */
 window.VIDEOS = [];
-window.YOUTUBE_CHANNEL_URL = "";
+window.YOUTUBE_CHANNEL_URL = "https://www.youtube.com/channel/UCIGg4OWox4gD8gfs48suyQg";
 window.activeVideoCategory = "Tümü";
 
 function videoEsc(s) {
