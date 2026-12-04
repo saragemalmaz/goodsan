@@ -238,7 +238,7 @@
                 <a href="#aktiviteler" onclick="navigateToActivities('Eğitim'); return false;" class="block px-3.5 py-2.5 rounded-xl text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg transition-colors">Eğitimler</a>
                 <a href="#aktiviteler" onclick="navigateToActivities('Duyuru'); return false;" class="block px-3.5 py-2.5 rounded-xl text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg transition-colors">Duyurular</a>
                 <a href="#aktiviteler" onclick="navigateToActivities('Bilgi notu'); return false;" class="block px-3.5 py-2.5 rounded-xl text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg transition-colors">Bilgi Notları</a>
-                <a href="#aktiviteler" onclick="navigateToActivities('Blog yazısı'); return false;" class="block px-3.5 py-2.5 rounded-xl text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg transition-colors">Blog Yazıları</a>
+                <a href="#aktiviteler" onclick="navigateTo('blog'); return false;" class="block px-3.5 py-2.5 rounded-xl text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg transition-colors">Blog Yazıları</a>
               </div>
             </div>
           </div>
@@ -288,7 +288,7 @@
               <a href="#aktiviteler" onclick="navigateToActivities('Eğitim'); closeMobileMenu(); return false;" class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">Eğitimler</a>
               <a href="#aktiviteler" onclick="navigateToActivities('Duyuru'); closeMobileMenu(); return false;" class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">Duyurular</a>
               <a href="#aktiviteler" onclick="navigateToActivities('Bilgi notu'); closeMobileMenu(); return false;" class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">Bilgi Notları</a>
-              <a href="#aktiviteler" onclick="navigateToActivities('Blog yazısı'); closeMobileMenu(); return false;" class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">Blog Yazıları</a>
+              <a href="#aktiviteler" onclick="navigateTo('blog'); closeMobileMenu(); return false;" class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">Blog Yazıları</a>
             </div>
           </div>
           <a href="#blog" onclick="navigateTo('blog'); closeMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-dark hover:bg-brand-bg">Blog</a> <a href="#iletisim" onclick="navigateTo('iletisim'); closeMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-dark hover:bg-brand-bg">İletişim</a>
@@ -762,18 +762,6 @@
         actionLabel: 'Oku',
         image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
         content: 'EUREKA-Eurostars programı, Ar-Ge odaklı KOBİ\'lerin uluslararası pazarlara açılması için en etkili hibe mekanizmalarından biridir. Bilgi notumuzda konsorsiyum sözleşmesi, fikri mülkiyet paylaşımı ve ulusal fonlama kurallarını bulabilirsiniz.'
-      },
-      {
-        id: 'act-6',
-        category: 'Blog yazısı',
-        tag: 'Yatırım ve bölgesel',
-        title: 'Yatırım Teşvik Belgesi ile HAMLE Programı Arasındaki Temel Farklar',
-        summary: 'Makine-teçhizat ve yeni tesis yatırımı planlayan sanayiciler için doğru teşvik stratejisini seçme kriterleri.',
-        date: '28.10.2026',
-        meta: '4 dk okuma',
-        actionLabel: 'Oku',
-        image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-        content: 'Yatırım Teşvik Belgesi genel ve bölgesel yatırımlarda hızlı vergi avantajı sağlarken, Teknoloji Odaklı Sanayi Hamlesi (HAMLE) öncelikli ürün listesinde yer alan yüksek katma değerli yatırımlar için Ar-Ge ve yatırım desteklerini tek pencerede birleştirir.'
       }
     ];
 
@@ -1845,7 +1833,7 @@
 
     // --- 5. AKTİVİTELER ---
     function renderActivitiesPage() {
-      const categories = ['Tümü', 'Etkinlik', 'Eğitim', 'Duyuru', 'Bilgi notu', 'Blog yazısı'];
+      const categories = ['Tümü', 'Etkinlik', 'Eğitim', 'Duyuru', 'Bilgi notu'];
       const filtered = activeActivityFilter === 'Tümü'
         ? activitiesData
         : activitiesData.filter(a => a.category === activeActivityFilter);
