@@ -4,6 +4,7 @@
    YouTube kanalı açılınca YOUTUBE_CHANNEL_URL değerini kanal adresiyle doldurun.
    Dizi boşken Videolar bağlantısı menüde görünmez; ilk video eklenince kendiliğinden görünür. */
 window.VIDEOS = [
+  { title: "Ar-Ge ve Tasarım Merkezi Kurulumu ve Başvuru Şartları", description: "Ar-Ge ve tasarım merkezi kurulum süreci ile başvuru şartlarına genel bakış.", category: "Tanıtım", youtubeId: "wtIwvBzLwus" },
   { title: "KOSGEB Yeşil Sanayi Programı: Kısa Sunum", description: "Program özeti: destek tutarı, destek oranı, proje süresi ve geri ödeme koşulları.", category: "Tanıtım", file: "videolar/kosgeb-yesil-sanayi.mp4", poster: "videolar/kosgeb-yesil-sanayi.jpg" },
   { title: "Teknopark ve TEKMER Vergi Avantajları", description: "4691 ve 5746 sayılı kanunlar kapsamında iki teşvik sisteminin karşılaştırması.", category: "Tanıtım", file: "videolar/teknopark-vs-tekmer.mp4", poster: "videolar/teknopark-vs-tekmer.jpg" },
   { title: "Teknopark Muafiyet Raporu ve Ar-Ge Personeli", description: "Ar-Ge faaliyeti yürüten şirketler ve girişimciler için muafiyet raporu ve yazılımcı personel başlığı.", category: "Tanıtım", file: "videolar/teknopark-muafiyet-raporu.mp4", poster: "videolar/teknopark-muafiyet-raporu.jpg" }
