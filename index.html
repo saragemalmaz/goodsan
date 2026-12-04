@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Lenis Smooth Scroll (iOS benzeri yumuşak ataletli kaydırma) -->
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script> <script src="blog-posts.js"></script>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -242,7 +242,7 @@
               </div>
             </div>
           </div>
-          <a href="#iletisim" onclick="navigateTo('iletisim'); return false;" data-nav="iletisim"
+          <a href="#blog" onclick="navigateTo('blog'); return false;" data-nav="blog" class="nav-link px-4 py-2.5 rounded-lg text-base font-semibold tracking-[0.01em] transition-colors">Blog</a> <a href="#iletisim" onclick="navigateTo('iletisim'); return false;" data-nav="iletisim"
              class="nav-link px-4 py-2.5 rounded-lg text-base font-semibold tracking-[0.01em] transition-colors">
             İletişim
           </a>
@@ -291,7 +291,7 @@
               <a href="#aktiviteler" onclick="navigateToActivities('Blog yazısı'); closeMobileMenu(); return false;" class="block px-3 py-2 rounded-lg text-sm text-brand-slate hover:text-brand-blue hover:bg-brand-bg">Blog Yazıları</a>
             </div>
           </div>
-          <a href="#iletisim" onclick="navigateTo('iletisim'); closeMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-dark hover:bg-brand-bg">İletişim</a>
+          <a href="#blog" onclick="navigateTo('blog'); closeMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-dark hover:bg-brand-bg">Blog</a> <a href="#iletisim" onclick="navigateTo('iletisim'); closeMobileMenu(); return false;" class="block px-4 py-3 rounded-xl text-base font-semibold text-brand-dark hover:bg-brand-bg">İletişim</a>
           <div class="pt-3 px-2">
             <button type="button" onclick="navigateTo('iletisim'); closeMobileMenu();"
                     class="w-full py-3 px-5 rounded-xl bg-brand-blue hover:bg-brand-blueHover text-white font-semibold text-center shadow-sm">
@@ -347,7 +347,7 @@
             <li><a href="#hakkimizda" onclick="navigateTo('hakkimizda'); return false;" class="hover:text-white transition-colors">Hakkımızda</a></li>
             <li><a href="#hakkimizda" onclick="navigateTo('hakkimizda', 'referanslar'); return false;" class="hover:text-white transition-colors">Referanslar</a></li>
             <li><a href="#aktiviteler" onclick="navigateTo('aktiviteler'); return false;" class="hover:text-white transition-colors">Aktiviteler</a></li>
-            <li><a href="#iletisim" onclick="navigateTo('iletisim'); return false;" class="hover:text-white transition-colors">İletişim</a></li>
+            <li><a href="#blog" onclick="navigateTo('blog'); return false;" class="hover:text-white transition-colors">Blog</a></li><li><a href="#iletisim" onclick="navigateTo('iletisim'); return false;" class="hover:text-white transition-colors">İletişim</a></li>
           </ul>
         </div>
 
@@ -2239,7 +2239,7 @@
       const isDarkSurface = mode === 'hero-top' || mode === 'floating';
       document.querySelectorAll('.nav-link').forEach(link => {
         const key = link.getAttribute('data-nav');
-        const isActive = key === currentRoute || (key === 'hizmetlerimiz' && currentRoute === 'hizmet-detay');
+        const isActive = key === currentRoute || (key === 'hizmetlerimiz' && currentRoute === 'hizmet-detay') || (key === 'blog' && currentRoute === 'blog-yazi');
 
         link.classList.remove(
           'text-brand-blue', 'bg-brand-soft/80', 'font-bold', 'text-brand-slate',
@@ -2287,7 +2287,7 @@
         if (currentRoute === 'hizmetlerimiz') root.innerHTML = renderServicesPage();
         else if (currentRoute === 'hizmet-detay') root.innerHTML = renderServiceDetailPage(currentServiceSlug);
         else if (currentRoute === 'hakkimizda') root.innerHTML = renderAboutPage();
-        else if (currentRoute === 'aktiviteler') root.innerHTML = renderActivitiesPage();
+        else if (currentRoute === 'aktiviteler') root.innerHTML = renderActivitiesPage(); else if (currentRoute === 'blog') root.innerHTML = renderBlogPage(); else if (currentRoute === 'blog-yazi') root.innerHTML = renderBlogPostPage(window.currentBlogSlug);
         else if (currentRoute === 'iletisim') root.innerHTML = renderContactPage();
         else root.innerHTML = renderHomePage();
       }
